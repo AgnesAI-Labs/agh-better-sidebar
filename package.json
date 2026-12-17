@@ -1,0 +1,55 @@
+{
+  "name": "agh-better-sidebar",
+  "version": "0.35.1",
+  "description": "Selection-action skills from the better sidebar workbench: explain a quoted passage, or apply an explicitly requested edit to it in place or through a prepared draft.",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "Better sidebar selection actions",
+          "summary": "Explain or edit a quoted selection, with draft-commit safety rules, as two bundled skills.",
+          "description": "Registers the clue-selection-explain and clue-selection-edit skills: read-only explanation of a quoted passage, and an explicitly requested edit applied either to the original file in place or to a prepared draft body committed through a fixed local endpoint.",
+          "locales": {
+            "zh-CN": {
+              "displayName": "侧栏选区动作",
+              "summary": "把「解释选区」与「编辑选区」两套选择动作作为技能随包提供，包含草稿提交的安全规则。",
+              "description": "注册 clue-selection-explain 与 clue-selection-edit 两个技能：只读地解释引用段落；以及按明确要求就地修改原文件，或修改准备好的草稿正文并通过固定本地端点提交。"
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "skills"
+    ],
+    "metadata": {
+      "displayName": "Better sidebar selection actions",
+      "summary": "Explain or edit a quoted selection, with draft-commit safety rules, as two bundled skills.",
+      "description": "Registers the clue-selection-explain and clue-selection-edit skills: read-only explanation of a quoted passage, and an explicitly requested edit applied either to the original file in place or to a prepared draft body committed through a fixed local endpoint.",
+      "locales": {
+        "zh-CN": {
+          "displayName": "侧栏选区动作",
+          "summary": "把「解释选区」与「编辑选区」两套选择动作作为技能随包提供，包含草稿提交的安全规则。",
+          "description": "注册 clue-selection-explain 与 clue-selection-edit 两个技能：只读地解释引用段落；以及按明确要求就地修改原文件，或修改准备好的草稿正文并通过固定本地端点提交。"
+        }
+      }
+    }
+  }
+}
